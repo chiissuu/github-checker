@@ -2,6 +2,8 @@ English · [Español](READMEs/README.es.md)
 
 # GitHub Checker
 
+[![Tests](https://github.com/chiissuu/github-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/chiissuu/github-checker/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A Python command-line tool that lists the GitHub accounts you follow that do not follow you back. It downloads your followers and following through the official REST API, compares account IDs, and writes TXT, CSV or JSON locally.
 
 ## Requirements
@@ -90,3 +92,7 @@ See the [complete guide in Spanish](Documentacion-Interna/Unfollow.md) for token
 - [Followers endpoints](https://docs.github.com/en/rest/users/followers)
 - [User endpoints](https://docs.github.com/en/rest/users/users)
 - [Rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api)
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).

@@ -2,6 +2,8 @@
 
 # GitHub Checker
 
+[![Tests](https://github.com/chiissuu/github-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/chiissuu/github-checker/actions/workflows/tests.yml) [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](../LICENSE)
+
 Programa de consola en Python que obtiene las cuentas que sigues en GitHub y que no te siguen de vuelta. Consulta la API oficial y guarda el resultado en TXT, CSV o JSON.
 
 ## Requisitos
@@ -129,3 +131,7 @@ Consulta la [guía de unfollow](../Documentacion-Interna/Unfollow.md): permisos,
 ## Documentación para Obsidian
 
 Empieza por [Inicio](../Documentacion-Interna/Inicio.md). El directorio contiene contexto, decisiones, funcionamiento, pendientes y sesiones, conectados mediante enlaces Markdown.
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](../LICENSE).
